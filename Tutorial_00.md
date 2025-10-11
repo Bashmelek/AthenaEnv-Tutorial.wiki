@@ -6,8 +6,8 @@ dark_mode = true
 default_script = "Sophia/Tutorial_00.js"
 
 ```
-
-Then in the js file (Tutorial_00.js) but in this code, for the "Hello World" program.
+<br/>
+Then in the js file (Tutorial_00.js) put in this code, for the "Hello World" program.
 
 ```
 const font = new Font("default");
