@@ -11,3 +11,5 @@ Screen.display(() => {
 });
 
 ```
+
+This is essentially Hello World again, but notice this time we are using Screen.display() instead of os.setInterval().  This function sets the function that will be called every screen update, and it will be what we use hereon out.
